@@ -78,20 +78,27 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="992" height="668" alt="image" src="https://github.com/user-attachments/assets/2f8620cc-9cce-4401-b3d0-ee8089a1d9e0" />
+
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="965" height="820" alt="image" src="https://github.com/user-attachments/assets/929553f8-0d0e-49e3-a54f-9d7834c8bc62" />
+
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="995" height="766" alt="image" src="https://github.com/user-attachments/assets/2f87ccc1-645a-454b-8af2-c134dabee77e" />
+
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="1007" height="781" alt="image" src="https://github.com/user-attachments/assets/1a384d88-a3f6-453a-8547-f3d4d105d7a8" />
+
+<img width="987" height="746" alt="image" src="https://github.com/user-attachments/assets/a85974b9-7f6f-47e4-ae7e-031b8f76a2cc" />
+
+
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+//Foi interessante e importante entender os conceitos de Agentes, skill, Harness, e toda a prática.
